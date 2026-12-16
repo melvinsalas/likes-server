@@ -1,0 +1,11 @@
+name = "likes"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Serves public/likes.js at https://<your domain>/likes.js
+assets = { directory = "./public" }
+
+[[d1_databases]]
+binding = "DB"
+database_name = "likes"
+database_id = "<paste the id from wrangler d1 create here>"
